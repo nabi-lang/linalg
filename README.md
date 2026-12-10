@@ -16,7 +16,7 @@ wasm included.
 nabi add linalg
 ```
 
-Needs Nabi 0.1 or later.
+Needs Nabi 0.2 or later.
 
 ## Usage
 
