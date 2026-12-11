@@ -1,4 +1,4 @@
-use pkg::tests::suite::{EPS, close, cfro, crand, expect, fro, rand, spd, throws_kind, units};
+use pkg::tests::suite::{EPS, cfro, close, crand, expect, fro, rand, spd, throws_kind, units};
 use core::array::{Array, Matrix, Vector};
 use core::num::Complex;
 
